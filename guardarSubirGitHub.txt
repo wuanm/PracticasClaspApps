@@ -1,0 +1,9 @@
+mkdir MiProyectoClasp
+cd MiProyectoClasp
+git init
+echo "# Mi Proyecto con Clasp" > README.md
+git add .
+git commit -m "Primer commit"
+git branch -M main
+git remote add origin https://github.com/wuanm/MiProyectoClasp.git
+git push -u origin main
